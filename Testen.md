@@ -27,21 +27,19 @@ Voor de div kunnen we de zelfde principe gebruiken of te wel er zijn 2 manieren 
 
 ## Verteller/Screen reader van Windows
 
-Ik was benieuwd naar hoe de screen reader functie werkte ik dacht dat je er wat voor moest instaleren maar het zit al in windows als je naar instellingen  > Toegangelijkheid > verteller. gaat
+Ik was benieuwd naar hoe de screen reader functie werkte ik dacht dat je er wat voor moest instaleren maar het zit al in windows als je naar instellingen  > Toegangelijkheid > verteller gaat. Ik had hierbij de verteller aangezet en de Amazon website getest of het werkelijk werkt.
 ![Schermafbeelding 2023-10-17 175506](https://github.com/OniWithTheHoodie/all-human-wcag-audit/assets/144009897/3ebe65e0-e614-4aa7-b603-102c1bd750ac)
-
-Ik had hierbij de verteller aangezet en de Amazon website getest of het werkelijk werkt.
-
-![Schermafbeelding 2023-10-17 165406](https://github.com/OniWithTheHoodie/all-human-wcag-audit/assets/144009897/3b63690d-0e21-465f-929a-33c544b8763d)
-![Schermafbeelding 2023-10-17 165347](https://github.com/OniWithTheHoodie/all-human-wcag-audit/assets/144009897/b7804b52-856f-4166-912f-2f3d1663916d)
 
 Je kunt de website navigeren met de tab, en het geeft aan waar je precies bent met de tab.
 
 In de afbeelding gaf het aan dat het een navigatie was met de naam "Bestellers" en een categorie met "Decoratie".
 
+![Schermafbeelding 2023-10-17 165406](https://github.com/OniWithTheHoodie/all-human-wcag-audit/assets/144009897/3b63690d-0e21-465f-929a-33c544b8763d)
+![Schermafbeelding 2023-10-17 165347](https://github.com/OniWithTheHoodie/all-human-wcag-audit/assets/144009897/b7804b52-856f-4166-912f-2f3d1663916d)
+
 waar ik wel tegen aanliep dat beter kon naar mijn mening als je op de menu stond gaf het alleen aan dat het een menu was maar wat zit er precies in de menu lijkt mij handig voor de gebruiker om te weten.
 
-In de inspecter staat in de code een aria-label="menu openen". Dit wordt ook door de verteller aangekondigd. Een betere oplossing lijkt mij om de titel of alt-tag te gebruiken om de menucategorieën te beschrijven. Verder geeft het menu ook aan waar je bent als je met de tab navigeert, maar dat extra beetje zou de ervaring voor de gebruiker veel makkelijker maken.
+In de inspecter staat in de code een `<a href="Amazonlinkje" aria-label="menu openen"> </a>`. Dit wordt ook door de verteller aangekondigd. Een betere oplossing lijkt mij om de titel of alt-tag te gebruiken om de menucategorieën te beschrijven. Een andere optie is om de aria-label een betere omschrijving te geven, zoals `<a href="Amazonlinkje" aria-label="menu openen categorieën"> </a>`. Verder geeft het menu ook aan waar je bent als je met de tab navigeert, waar het duidelijk aangeeft of je op elektronica, make-up, etc. staat. Toch zou een extra beetje informatie de ervaring voor de gebruiker veel makkelijker maken.
 
 ![Schermafbeelding 2023-10-17 180657](https://github.com/OniWithTheHoodie/all-human-wcag-audit/assets/144009897/8a038924-77fd-4114-a811-370c6280f4cc)
 ![Schermafbeelding 2023-10-17 181528](https://github.com/OniWithTheHoodie/all-human-wcag-audit/assets/144009897/77cf8b7d-4d7d-4d59-b062-44425f069ec2)
