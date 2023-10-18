@@ -1,4 +1,5 @@
-## Test fase
+<details>
+<summary>Test Fase</summary>
 
 Voor deze test heb ik besloten om de website van Amazon te inspecteren door middel van Lighthouse te gebruiken. Hiermee kan ik zien of de website 0-100% toegankelijk is voor gebruikers met een beperking. Tot mijn verbazing had ik verwacht dat Amazon, het grote bedrijf dat veel producten verkoopt en verzendt, de website 100% toegankelijk zou zijn. Het zit op 93%, wat wel goed is en ook een hoge score. Het zou echter nog steeds lastig zijn voor een gebruiker die een screenreader gebruikt om te begrijpen wat er voor de gebruiker wordt voorgelezen.
 
@@ -7,10 +8,13 @@ Voor deze test heb ik besloten om de website van Amazon te inspecteren door midd
 Hier kun je ook zien dat de score veranderde naar 81% toen ik het weer ging testen. Amazon is actief bezig met het plaatsen van nieuwe content, dus denk ik dat ze ook de nieuwe content toegankelijk moeten maken.
 
 ![Schermafbeelding 2023-10-17 172305](https://github.com/OniWithTheHoodie/all-human-wcag-audit/assets/144009897/4fb60d29-1aef-4c84-a11d-092340880ab4)
+</details>
 
 ***
 
-## Meldingen
+<details>
+<summary>Meldingen</summary>
+
 Hiervoor vertelde ik over issues dat een gebruiker die een screenreader gebruikt mogelijk tegenkomt. De gebruiker kan tegen iets aanlopen dat voorgelezen wordt, maar niet begrijpt wat het precies is. Dit kwam ook aan bod bij de meldingen bij de Lighthouse van de inspector.
 
 Er werdt aangegeven dat de elementen geen titel hadden deze waren de iframe en divs.
@@ -25,9 +29,16 @@ In de iframe zet je de titel en in een spatie zet je de omschrijving van dit ele
 `<iframe src="Amazon-Cadeaubon" title="Amazon Baby wagen Cadeaubon"></iframe>`
 
 Voor de div kunnen we de zelfde principe gebruiken of te wel er zijn 2 manieren door met alt en title de omschrijving van de element te kunnen aangeven.
-`<div id="cadeaubon" alt="Amazon Baby wagen Cadeaubon"></div>` of `<div id="cadeaubon" title="Amazon Baby wagen Cadeaubon"></div> `
 
-## Verteller/Screen reader van Windows
+
+```<div id="cadeaubon" alt="Amazon Baby wagen Cadeaubon"></div> of <div id="cadeaubon" title="Amazon Baby wagen Cadeaubon"></div>```
+</details>
+
+
+***
+
+<details>
+<summary>Verteller/Screen reader van Windows</summary>
 
 Ik was benieuwd naar hoe de screen reader functie werkte ik dacht dat je er wat voor moest instaleren maar het zit al in windows als je naar instellingen  > Toegangelijkheid > verteller gaat. Ik had hierbij de verteller aangezet en de Amazon website getest of het werkelijk werkt.
 ![Schermafbeelding 2023-10-17 175506](https://github.com/OniWithTheHoodie/all-human-wcag-audit/assets/144009897/3ebe65e0-e614-4aa7-b603-102c1bd750ac)
@@ -50,3 +61,5 @@ In de inspecter staat in de code een `<a href="Amazonlinkje" aria-label="menu op
 Verder werkte het filtersysteem goed. Het geeft aan of het aanvinken uit of aangeschakeld is, en de omschrijving van het item waarop je klikt.
 
 Meeste dingen hebben een omschrijving. Als Amazon de website aanpast, kun je ze betrappen op toegankelijkheid die nog niet is toegepast.
+</details>
+
