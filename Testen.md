@@ -1,9 +1,11 @@
 ## Test fase
 
 Voor deze test heb ik besloten om de website van Amazon te inspecteren door middel van Lighthouse te gebruiken. Hiermee kan ik zien of de website 0-100% toegankelijk is voor gebruikers met een beperking. Tot mijn verbazing had ik verwacht dat Amazon, het grote bedrijf dat veel producten verkoopt en verzendt, de website 100% toegankelijk zou zijn. Het zit op 93%, wat wel goed is en ook een hoge score. Het zou echter nog steeds lastig zijn voor een gebruiker die een screenreader gebruikt om te begrijpen wat er voor de gebruiker wordt voorgelezen.
+
 ![Schermafbeelding 2023-10-17 161838](https://github.com/OniWithTheHoodie/all-human-wcag-audit/assets/144009897/a9694889-2e0a-4008-bc7a-ba40c0506e6f)
 
 Hier kun je ook zien dat de score veranderde naar 81% toen ik het weer ging testen. Amazon is actief bezig met het plaatsen van nieuwe content, dus denk ik dat ze ook de nieuwe content toegankelijk moeten maken.
+
 ![Schermafbeelding 2023-10-17 172305](https://github.com/OniWithTheHoodie/all-human-wcag-audit/assets/144009897/4fb60d29-1aef-4c84-a11d-092340880ab4)
 
 ***
