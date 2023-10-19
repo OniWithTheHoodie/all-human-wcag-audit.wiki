@@ -63,3 +63,31 @@ Verder werkte het filtersysteem goed. Het geeft aan of het aanvinken uit of aang
 Meeste dingen hebben een omschrijving. Als Amazon de website aanpast, kun je ze betrappen op toegankelijkheid die nog niet is toegepast.
 </details>
 
+
+***
+
+
+<details>
+<summary>KLEUR EN CONTRAST</summary>
+
+Onze webpagina voldoet niet aan de eisen van w3c (1.4.3)<br>
+zo wel de h1(lichtblauw) & h2(lichtgroen) zijn niet geschikt voor een witte achtergrond<br>
+
+Contrast voor h1:<br>
+<img src="https://github.com/Daan645/b-rain/assets/144009667/4b955463-dd3c-4901-9f04-19ab57eeac95" width=500px>
+
+Contrast voor Selection:<br>
+<img src="https://github.com/Daan645/b-rain/assets/144009667/e45d333a-26a8-4eb4-a301-adfbdc8cb7f6" width=250px>
+
+
+**Check the contrast for all icons.**
+
+Wij hebben een social media-icoon gemaakt dat linkt naar de LinkedIn van SpatWater.
+
+Wij hebben ook een test gedaan op het icoon en het voldoet aan de AA-eisen (componenten van de gebruikersinterface en grafische objecten).
+
+
+![Schermafbeelding 2023-10-18 115654](https://github.com/Daan645/b-rain/assets/144009897/e0c8ec4e-b209-4364-aeb5-e4d370711802)
+
+</details>
+
